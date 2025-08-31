@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_color"
+    tools:context=".enterVisaFragment">
+
+    <!-- Top bar -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/visaHeader"
+        android:layout_width="match_parent"
+        android:layout_height="170dp"
+        android:background="@color/backprofile"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/profile"
+            android:layout_width="50dp"
+            android:layout_height="40dp"
+            android:src="@drawable/user"
+            app:layout_constraintTop_toTopOf="@id/visaHeader"
+            app:layout_constraintStart_toStartOf="@id/visaHeader"/>
+
+        <TextView
+            android:id="@+id/profilename"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="@string/simon"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.136"
+            app:layout_constraintStart_toStartOf="@+id/profile"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <TextView
+            android:id="@+id/visaTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/enter_visa_details"
+            android:textSize="30sp"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:layout_marginTop="40dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Card Number -->
+    <TextView
+        android:id="@+id/cardNumberLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/card_number"
+        android:textColor="@color/wallet"
+        android:textSize="20sp"
+        app:layout_constraintTop_toBottomOf="@id/visaHeader"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_margin="24dp"/>
+
+    <EditText
+        android:id="@+id/cardNumberInput"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:hint="@string/enter_card_number"
+        android:inputType="number"
+        android:maxLength="16"
+        android:padding="12dp"
+        android:textColor="@color/white"
+        android:textColorHint="@color/wallet"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/cardNumberLabel"
+        android:layout_marginHorizontal="24dp"/>
+
+    <!-- Expiry Date -->
+    <TextView
+        android:id="@+id/expiryLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/expiry_date"
+        android:textColor="@color/wallet"
+        android:textSize="20sp"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/cardNumberInput"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="24dp"/>
+
+    <EditText
+        android:id="@+id/expiryInput"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:hint="@string/mm_yy"
+        android:inputType="date"
+        android:padding="12dp"
+        android:textColor="@color/white"
+        android:textColorHint="@color/wallet"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/expiryLabel"
+        android:layout_marginHorizontal="24dp"/>
+
+    <!-- CVV -->
+    <TextView
+        android:id="@+id/cvvLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/cvv"
+        android:textColor="@color/wallet"
+        android:textSize="20sp"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/expiryInput"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="24dp"/>
+
+    <EditText
+        android:id="@+id/cvvInput"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:hint="@string/enter_cvv"
+        android:inputType="numberPassword"
+        android:maxLength="3"
+        android:padding="12dp"
+        android:textColor="@color/white"
+        android:textColorHint="@color/wallet"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/cvvLabel"
+        android:layout_marginHorizontal="24dp"/>
+
+    <!-- Confirm button -->
+    <Button
+        android:id="@+id/confirmVisa"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:text="@string/confirm"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/backprofile"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_margin="24dp"
+        android:textSize="25sp"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

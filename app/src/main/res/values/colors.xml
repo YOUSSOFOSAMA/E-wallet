@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background_color">#F1F3F6</color>
+    <color name="wallet">#3D6670</color>
+    <color name="progress">#DDDDDD</color>
+    <color name="indicator">#404CB2</color>
+    <color name="totalbal">#A8ADDD</color>
+    <color name="backprofile">#243972</color>
+</resources>

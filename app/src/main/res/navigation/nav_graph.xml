@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/signInFragment">
+
+    <fragment
+        android:id="@+id/signInFragment"
+        android:name="com.example.e_walletapp.signInFragment"
+        android:label="fragment_sign_in"
+        tools:layout="@layout/fragment_sign_in" >
+        <action
+            android:id="@+id/action_signInFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+        <action
+            android:id="@+id/action_signInFragment_to_signUpFragment"
+            app:destination="@id/signUpFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.e_walletapp.profileFragment"
+        android:label="fragment_profile"
+        tools:layout="@layout/fragment_profile" >
+        <action
+            android:id="@+id/action_profileFragment_to_transferFragment"
+            app:destination="@id/transferFragment" />
+        <action
+            android:id="@+id/action_profileFragment_to_chargeFragment"
+            app:destination="@id/chargeFragment" />
+        <action
+            android:id="@+id/action_profileFragment_to_signInFragment"
+            app:destination="@id/signInFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/signUpFragment"
+        android:name="com.example.e_walletapp.signUpFragment"
+        android:label="fragment_sign_up"
+        tools:layout="@layout/fragment_sign_up" >
+        <action
+            android:id="@+id/action_signUpFragment_to_signInFragment2"
+            app:destination="@id/signInFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/transferFragment"
+        android:name="com.example.e_walletapp.transferFragment"
+        android:label="fragment_transfer"
+        tools:layout="@layout/fragment_transfer" >
+        <action
+            android:id="@+id/action_transferFragment_to_signInFragment"
+            app:destination="@id/signInFragment" />
+        <action
+            android:id="@+id/action_transferFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/chargeFragment"
+        android:name="com.example.e_walletapp.chargeFragment"
+        android:label="fragment_charge"
+        tools:layout="@layout/fragment_charge" >
+        <action
+            android:id="@+id/action_chargeFragment_to_enterVisaFragment"
+            app:destination="@id/enterVisaFragment" />
+        <action
+            android:id="@+id/action_chargeFragment_to_enterPaypalFragment"
+            app:destination="@id/enterPaypalFragment" />
+        <action
+            android:id="@+id/action_chargeFragment_to_enterMastercaedFragment"
+            app:destination="@id/enterMastercaedFragment" />
+        <action
+            android:id="@+id/action_chargeFragment_to_signInFragment"
+            app:destination="@id/signInFragment" />
+        <action
+            android:id="@+id/action_chargeFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/enterMastercaedFragment"
+        android:name="com.example.e_walletapp.enterMastercaedFragment"
+        android:label="fragment_enter_mastercaed"
+        tools:layout="@layout/fragment_enter_mastercaed" >
+        <action
+            android:id="@+id/action_enterMastercaedFragment_to_signInFragment"
+            app:destination="@id/signInFragment" />
+        <action
+            android:id="@+id/action_enterMastercaedFragment_to_chargeFragment"
+            app:destination="@id/chargeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/enterVisaFragment"
+        android:name="com.example.e_walletapp.enterVisaFragment"
+        android:label="fragment_enter_visa"
+        tools:layout="@layout/fragment_enter_visa" >
+        <action
+            android:id="@+id/action_enterVisaFragment_to_signInFragment"
+            app:destination="@id/signInFragment" />
+        <action
+            android:id="@+id/action_enterVisaFragment_to_chargeFragment"
+            app:destination="@id/chargeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/enterPaypalFragment"
+        android:name="com.example.e_walletapp.enterPaypalFragment"
+        android:label="fragment_enter_paypal"
+        tools:layout="@layout/fragment_enter_paypal" >
+        <action
+            android:id="@+id/action_enterPaypalFragment_to_signInFragment"
+            app:destination="@id/signInFragment" />
+        <action
+            android:id="@+id/action_enterPaypalFragment_to_chargeFragment"
+            app:destination="@id/chargeFragment" />
+    </fragment>
+</navigation>
